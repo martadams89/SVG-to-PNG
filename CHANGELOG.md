@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.8](https://github.com/martadams89/SVG-to-PNG/compare/v0.4.7...v0.4.8) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update dependency motion to v15 ([#55](https://github.com/martadams89/SVG-to-PNG/issues/55)) ([4eaf73f](https://github.com/martadams89/SVG-to-PNG/commit/4eaf73ffef1d579911961342eacf9ce1d5da1b3a))
+
 ## [0.4.7](https://github.com/martadams89/SVG-to-PNG/compare/v0.4.6...v0.4.7) (2026-10-03)
 
 
