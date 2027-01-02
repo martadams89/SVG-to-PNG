@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.9](https://github.com/martadams89/SVG-to-PNG/compare/v0.4.8...v0.4.9) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency react-dropzone to v21 ([#60](https://github.com/martadams89/SVG-to-PNG/issues/60)) ([74874a5](https://github.com/martadams89/SVG-to-PNG/commit/74874a54569561847701f2772f6338566979a6ad))
+
 ## [0.4.8](https://github.com/martadams89/SVG-to-PNG/compare/v0.4.7...v0.4.8) (2026-12-05)
 
 
